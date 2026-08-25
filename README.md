@@ -1,16 +1,18 @@
-## Hi there 👋
+## Lazar Milosavljević
 
-<!--
-**lakipn/lakipn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior software engineer, Belgrade. Fifteen years on backend and distributed systems — mostly Java and Spring Boot, with Python and TypeScript, on AWS.
 
-Here are some ideas to get you started:
+Most recently I spent five years on a data-intensive platform serving customers in 16 countries: event-driven services on AWS, a migration to a multi-account Control Tower architecture, a production computer-vision system running at 100k+ images a day, and a 30%+ cut in monthly cloud spend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm building now**
+
+- [Tamanas](https://tamanas.com) — wishlist manager. Web app live; iOS and Android in review.
+- [LAIN](https://datageno.me/lain/) — AI nutrition assistant. In development.
+
+**A note on this profile**
+
+Most of what I build is proprietary or commercial, so it lives in private repositories. What's public here is small tooling I found useful enough to keep. If you're evaluating my work, [my site](https://lazarmilosavljevic.com) is the better starting point.
+
+**Interested in** — system design and architecture, distributed systems, performance and cost engineering, data engineering, and AI at the integration layer.
+
+[Website](https://lazarmilosavljevic.com) · [LinkedIn](https://www.linkedin.com/in/lazarmilosavljevic/)
