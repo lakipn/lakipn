@@ -7,7 +7,7 @@ Most recently I spent five years on a data-intensive platform serving customers 
 **What I'm building now**
 
 - [Tamanas](https://tamanas.com) — wishlist manager. Web app live; iOS and Android in review.
-- [LAIN](https://datageno.me/lain/) — AI nutrition assistant. In development.
+- [LAIN](https://lain.eat/) — AI nutrition assistant. In development.
 
 **A note on this profile**
 
